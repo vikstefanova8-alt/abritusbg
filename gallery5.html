@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Галерия наАрхеологическият резерват Абритус</title>
+	<link rel="stylesheet" type="text/css" href="styles.css" />
+	
+</head>
+<body>
+<div id="menu-mob" onclick="this.classList.toggle('open'); document.getElementById('menu').classList.toggle('open')"></div>
+<div id="pois" class="pageContainer">
+	<div id="headerContainer">
+		<div id="header" class="baseBlock">
+			<div id="logo"><a href="index.html">Абритус</a></div>
+			<div id="menu">
+				<a href="pois.html">Забележителности</a>
+				<a href="gallery.html">Галерия</a>
+				<a href="events.html">Контакти</a>
+			</div>
+		</div>
+	</div>
+	<div id="topTitle" class="baseBlock">
+		<h1>Откриване и археологически находки</h1>
+	</div>
+	<style>
+	div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+div.gallery-item img{
+ margin: 5px;
+  width:500px 
+ gallery-align: center
+}
+
+div.gallery-item:hover {
+  border: 10px solid #cbeef3;
+}
+
+div.gallery-item  {
+  width: 500px;
+  height: auto;
+ 
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+   
+}
+</style>
+</body>
+
+	<div id="page"> 
+	<div class="pageContainer">
+	
+
+<div class="gallery">
+<div class="gallery-item">
+  
+   <img src="images/img5.jpg" alt="Галерия" >
+  
+
+</div>
+	
+
+		<br class="clear" />
+	</div>
+	<div id="footer" class="baseBlock">
+		<p>Copyright © 2021 Domino EOOD. All Rights Reserved.</p>
+	</div>
+</div>
+</body>
+</html>

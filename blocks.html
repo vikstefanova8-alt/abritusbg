@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bg" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Блокове с float</title>
+<link rel="stylesheet" type="text/css" href="styles.css"/>
+<style>
+* { box-sizing: border-box;}
+.baseBlocks {
+	width: 100%;
+	margin: 0 auto;
+	padding: 0;
+}
+#block1 {
+	background: #f4e2da;
+}
+#block2 {
+	background: #b45253;
+	padding: 10px;
+}
+
+#block3 {
+	display: inline-block;
+	width: 60%;
+	height: 400px;
+	margin: 0;
+	padding: 10px;
+	background: #f29896;
+}
+#block4 {
+	width: 40%;
+	height: 400px;
+	float: right;
+	background: #62505a;
+}
+span {
+	font-weight:bold;
+}
+div[id] {
+	text-align: center; padding: 10px;
+}
+</style>
+</head>
+<body>
+<div id="block1" class="baseBlocks">
+	<h1> Археологическият резерват Абритус </h1>
+</div>
+<div id="block2" class="baseBlocks">
+	<div id="block3">
+		<span>Археологическият резерват Абритус (1000 дка) 
+възниква като тракийско селище, доказано от оръдия на труда и битови предмети, включително жертвеника от времето на Реметалк I.
+Римляните завладяват района окончателно през 45 г. сл. Хр.
+Музеят е включен в „100-те национални туристически обекта”.Историята на Абритус остава неизвестна до 1887 г., когато акад.
+ Анание Явашов започва разкопки. По-късно Карел Шкорпил проявява интерес, а систематичните проучвания започват през 1953 г. под ръководството на проф. 
+ Теофил Иванов. Открити са артефакти от палеолита, неолита и каменно-медната епоха – кремъчни сечива, нефритен амулет, медни инструменти, култова пластика, накити. 
+ Намерено е и най-голямото късноантично златно монетно съкровище в България – 835 монети (4 кг).</span>
+	</div>
+	<div id="block4">
+		<span><img src="images/img1.jpg" width="550" height="388"/>
+		</span>
+	</div>
+	<span></span>
+</div>
+
+</body>
+</html>
